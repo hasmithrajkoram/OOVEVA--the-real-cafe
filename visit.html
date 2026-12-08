@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visit OOVEVA Cafe. View daily opening hours, copy our street address in one click, or send a table and event inquiry.">
+  <title>Visit &amp; Contact | OOVEVA Cafe</title>
+  <link rel="icon" href="ooveva-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="OOVEVA Home">
+        <img class="brand-logo" src="ooveva-logo.jpg" alt="OOVEVA circular stacked-cup logo">
+        <span class="brand-name">OOVEVA</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="menu.html">Menu</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link is-active" href="visit.html" aria-current="page">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="visit-title">
+      <div class="container">
+        <span class="eyebrow">Hours &amp; Location</span>
+        <h1 id="visit-title">Visit OOVEVA</h1>
+        <p>
+          Walk-ins are always welcome for coffee and courtyard seating. Planning a group brunch or
+          evening table? Send us a quick note below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Hours, location, and table inquiry">
+      <div class="container visit-grid">
+        <!-- Left Column: Hours Table, Address Card, and Exterior Photo -->
+        <div class="info-stack">
+          <div class="panel">
+            <h2>Opening Hours</h2>
+            <p>Our espresso bar opens at 8:00 AM daily, with kitchen service until close.</p>
+            <div class="hours-table-wrap">
+              <table class="hours-table">
+                <caption class="sr-only">OOVEVA Cafe weekly opening hours</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Hours</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Monday – Thursday</td>
+                    <td>8:00 AM – 10:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Friday</td>
+                    <td>8:00 AM – 11:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday</td>
+                    <td>8:30 AM – 11:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday</td>
+                    <td>8:30 AM – 10:30 PM</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Find the Courtyard</h2>
+            <p>Look for the white textured stone archway and trailing green vines.</p>
+
+            <address id="cafe-address" class="address-box">
+              OOVEVA Cafe &amp; Kitchen<br>
+              14 Courtyard Lane, Jubilee Hills<br>
+              Hyderabad, Telangana 500033
+            </address>
+
+            <div class="copy-row">
+              <button
+                id="copy-address-btn"
+                class="btn btn-primary"
+                type="button"
+                data-copy-text="OOVEVA Cafe & Kitchen, 14 Courtyard Lane, Jubilee Hills, Hyderabad, Telangana 500033"
+              >
+                Copy Address
+              </button>
+              <span id="copy-feedback" class="inline-feedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="visit-exterior-card">
+              <img
+                src="ooveva-exterior.jpg"
+                alt="OOVEVA Cafe exterior stone archway entrance and rooftop sign"
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact / Table Inquiry Form -->
+        <div class="panel">
+          <h2>Table &amp; Contact Inquiry</h2>
+          <p>
+            Reserve a courtyard table or ask about private coffee gatherings, dietary options, and
+            catering trays.
+          </p>
+
+          <form id="inquiry-form" class="inquiry-form" novalidate style="margin-top: 1.25rem;">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guest-name">Full Name *</label>
+                <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="e.g., Ananya Rao" required>
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-email">Email Address *</label>
+                <input id="guest-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="visit-date">Preferred Date</label>
+                <input id="visit-date" name="date" type="date">
+                <span class="field-error" id="error-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="party-size">Party Size / Topic</label>
+                <select id="party-size" name="topic">
+                  <option value="Table for 2">Table for 2</option>
+                  <option value="Table for 3–4">Table for 3–4</option>
+                  <option value="Group Table (5+)">Group Table (5+)</option>
+                  <option value="General Question">General Question</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="guest-message">Message or Seating Note *</label>
+              <textarea
+                id="guest-message"
+                name="message"
+                placeholder="Share your preferred time, outdoor seating request, or question..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div>
+              <button class="btn btn-primary" type="submit">Send Inquiry</button>
+            </div>
+
+            <div id="form-confirmation" class="form-confirmation" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="footer-logo" src="ooveva-logo.jpg" alt="OOVEVA Cafe logo">
+      <p class="footer-tagline">OOVEVA — Slow coffee, warm stone, and thoughtful plates.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit &amp; Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 OOVEVA Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

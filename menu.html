@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore OOVEVA Cafe's menu of espresso classics, iced citrus brews, matcha, sandwiches, artisan pizzas, pastas, and fresh bakes.">
+  <title>Menu | OOVEVA Cafe</title>
+  <link rel="icon" href="ooveva-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="OOVEVA Home">
+        <img class="brand-logo" src="ooveva-logo.jpg" alt="OOVEVA circular stacked-cup logo">
+        <span class="brand-name">OOVEVA</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link is-active" href="menu.html" aria-current="page">Menu</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="visit.html">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="menu-title">
+      <div class="container">
+        <span class="eyebrow">Seasonal Kitchen &amp; Coffee Bar</span>
+        <h1 id="menu-title">The OOVEVA Menu</h1>
+        <p>
+          Filter by category to browse our espresso bar, cold specialty pours, matcha, fresh bakes,
+          and hearty cafe plates.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Category Filter Menu -->
+    <section class="section" aria-label="Categorized cafe menu">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter menu by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="coffee" aria-pressed="false">Coffee</button>
+          <button class="filter-btn" type="button" data-filter="specialty" aria-pressed="false">Specialty</button>
+          <button class="filter-btn" type="button" data-filter="bakery" aria-pressed="false">Bakery</button>
+        </div>
+
+        <p id="menu-filter-status" class="menu-status" aria-live="polite">
+          Showing all categories (24 items)
+        </p>
+
+        <!-- Category 1: Coffee & Espresso -->
+        <div class="menu-category-group" data-category="coffee">
+          <div class="menu-category-heading">
+            <h2>Coffee &amp; Espresso</h2>
+            <span class="eyebrow">The Espresso Bar &amp; Cold Brews</span>
+          </div>
+
+          <div class="menu-items-grid">
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Espresso</h3>
+                <span class="price-tag">₹99</span>
+              </div>
+              <p>Focused single shot with rich caramel crema and a clean cocoa finish.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Cafe Latte</h3>
+                <span class="price-tag">₹179</span>
+              </div>
+              <p>Double espresso folded into silky micro-foamed milk, served hot or iced.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Macchiato</h3>
+                <span class="price-tag">₹169</span>
+              </div>
+              <p>Velvety espresso marked with a delicate dollop of textured milk foam.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Mochacciano</h3>
+                <span class="price-tag">₹219</span>
+              </div>
+              <p>Bold espresso balanced with bittersweet cocoa and steamed milk.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Affogato</h3>
+                <span class="price-tag">₹229</span>
+              </div>
+              <p>Chilled vanilla bean gelato drowned in a hot, freshly pulled espresso shot.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>OOVEVA Cold Coffee</h3>
+                <span class="price-tag">₹249</span>
+              </div>
+              <p>Chilled, creamy house cold coffee topped with a light, fluffy foam finish.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Iced Citrus Brew</h3>
+                <span class="price-tag">₹229</span>
+              </div>
+              <p>Slow-steeped cold brew infused with fresh orange juice and bright aromatics.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="coffee">
+              <div class="menu-item-header">
+                <h3>Berry Brew</h3>
+                <span class="price-tag">₹239</span>
+              </div>
+              <p>A vibrant blend of bold coffee and tart cranberry over crystal ice.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category 2: Matcha & Specialty -->
+        <div class="menu-category-group" data-category="specialty">
+          <div class="menu-category-heading">
+            <h2>Matcha &amp; Specialty</h2>
+            <span class="eyebrow">Botanical Coolers, Matcha &amp; Shakes</span>
+          </div>
+
+          <div class="menu-items-grid">
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Ceremonial Iced Matcha</h3>
+                <span class="price-tag">₹249</span>
+              </div>
+              <p>Stone-ground Japanese green tea hand-whisked and poured over chilled oat or dairy milk.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Sage Honey Matcha Latte</h3>
+                <span class="price-tag">₹269</span>
+              </div>
+              <p>Earthy ceremonial matcha lightly sweetened with raw wildflower honey and steamed milk.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Minty Melon Cooler</h3>
+                <span class="price-tag">₹239</span>
+              </div>
+              <p>Refreshing chilled melon layered with crushed garden mint and sparkling fizz.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Sweet &amp; Spicy Peach Cooler</h3>
+                <span class="price-tag">₹239</span>
+              </div>
+              <p>Juicy orchard peach balanced with a gentle spiced kick over ice.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Sea Breeze</h3>
+                <span class="price-tag">₹249</span>
+              </div>
+              <p>Crisp citrus and coastal botanicals crafted for warm terrace afternoons.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Mango Chilli Margarita</h3>
+                <span class="price-tag">₹249</span>
+              </div>
+              <p>Ripe tropical mango shaken with lime zest and a subtle chilli rim (zero-proof).</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>Oreo Shake</h3>
+                <span class="price-tag">₹239</span>
+              </div>
+              <p>Thick vanilla cream blended with crushed dark chocolate sandwich cookies.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="specialty">
+              <div class="menu-item-header">
+                <h3>KitKat Shake</h3>
+                <span class="price-tag">₹229</span>
+              </div>
+              <p>Creamy chilled chocolate malt blended with crisp wafer crunch.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category 3: Bakery & Bites -->
+        <div class="menu-category-group" data-category="bakery">
+          <div class="menu-category-heading">
+            <h2>Bakery &amp; Bites</h2>
+            <span class="eyebrow">Fresh Bakes, Sandwiches, Pizzas &amp; Kitchen Plates</span>
+          </div>
+
+          <div class="menu-items-grid">
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Cultured Butter Croissant</h3>
+                <span class="price-tag">₹169</span>
+              </div>
+              <p>Flaky, golden laminated pastry baked each morning for a crisp, airy crumb.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Garden Grill Sandwich</h3>
+                <span class="price-tag">₹249</span>
+              </div>
+              <p>Crunchy grilled seasonal vegetables layered in toasted artisan bread with herb spread.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Paneer Tikka Sandwich</h3>
+                <span class="price-tag">₹279</span>
+              </div>
+              <p>Smoky spiced paneer tikka packed inside warm, crisp grilled sourdough.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Pesto Chicken Sandwich</h3>
+                <span class="price-tag">₹399</span>
+              </div>
+              <p>Chargrilled chicken paired with fragrant house basil pesto and melted cheese.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Margherita Pizza</h3>
+                <span class="price-tag">₹379</span>
+              </div>
+              <p>Timeless thin-crust Margherita crafted with fresh tomato sauce, mozzarella, and basil.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Crispy Chicken Pesto Crunch</h3>
+                <span class="price-tag">₹449</span>
+              </div>
+              <p>Crispy fried chicken tossed in aromatic basil pesto over blistered artisan crust.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Pesto Genovese Pasta</h3>
+                <span class="price-tag">₹329</span>
+              </div>
+              <p>Al dente pasta tossed in vibrant green basil pesto, garlic, and aged parmesan.</p>
+            </article>
+
+            <article class="menu-item-card" data-category="bakery">
+              <div class="menu-item-header">
+                <h3>Aloo Tikki &amp; Korean Sliders</h3>
+                <span class="price-tag">₹229 / ₹369</span>
+              </div>
+              <p>Choose crisp spiced potato patty with zesty chutneys or gochujang-glazed chicken slider.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="footer-logo" src="ooveva-logo.jpg" alt="OOVEVA Cafe logo">
+      <p class="footer-tagline">OOVEVA — Slow coffee, warm stone, and thoughtful plates.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit &amp; Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 OOVEVA Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
